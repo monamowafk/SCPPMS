@@ -49,6 +49,8 @@ SCPPMS/
 ├── CMakeLists.txt           # CMake build configuration
 └── main.cpp                 # Application entry point
 ```
+## Class Diagram
+![UML Class Diagram](docs/UML.drawio.png)
 
 ## Automated Testing
 Unit tests are located in `tests/test_enforcement.cpp` using the `doctest` framework.
